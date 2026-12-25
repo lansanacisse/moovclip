@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "status": "asset-specification",
+  "description": "Spécification commune du mannequin Moovclip. Les clips CC0 existants restent la source de rendu tant que le modèle 3D et ses animations dédiées ne sont pas fournis.",
+  "character": {
+    "model": "assets/mannequin/moovclip-athlete.glb",
+    "required": false,
+    "identity": "Homme noir adulte, visage constant, barbe courte, coupe courte, peau brun foncé, musculature athlétique réaliste.",
+    "outfit": {
+      "torso": "shirtless",
+      "shorts": "black",
+      "socks": "white",
+      "trainers": "light-grey"
+    },
+    "render": {
+      "style": "realistic-3d",
+      "background": "#0D0D0D",
+      "format": "vertical",
+      "width": 1080,
+      "height": 1920,
+      "camera": "fixed-per-exercise"
+    },
+    "muscle_highlight": {
+      "color": "#F04432",
+      "style": "subtle-surface-tint-following-muscle-contours",
+      "avoid": "exposed-anatomy-or-xray-effect"
+    }
+  },
+  "exercises": [
+    {
+      "slug": "01-squat",
+      "source_clip": "bodyweight-squat",
+      "muscles": [
+        "quadriceps",
+        "glutes"
+      ],
+      "frames": 8
+    },
+    {
+      "slug": "02-fentes-halteres",
+      "source_clip": "dumbbell-forward-lunge",
+      "muscles": [
+        "quadriceps",
+        "glutes"
+      ],
+      "frames": 8
+    },
+    {
+      "slug": "03-souleve-de-terre-roumain-barre",
+      "source_clip": "barbell-romanian-deadlift",
+      "muscles": [
+        "hamstrings",
+        "glutes"
+      ],
+      "frames": 8
+    },
+    {
+      "slug": "04-hip-thrust-barre",
+      "source_clip": "barbell-hip-thrust",
+      "muscles": [
+        "glutes"
+      ],
+      "frames": 8
+    },
+    {
+      "slug": "05-pompes",
+      "source_clip": "push-up",
+      "muscles": [
+        "chest",
+        "triceps"
+      ],
+      "frames": 8
+    },
+    {
+      "slug": "06-developpe-couche-halteres",
+      "source_clip": "dumbbell-bench-press",
+      "muscles": [
+        "chest",
+        "triceps"
+      ],
+      "frames": 8
+    },
+    {
+      "slug": "07-ecarte-couche-halteres",
+      "source_clip": "dumbbell-fly",
+      "muscles": [
+        "chest"
+      ],
+      "frames": 8
+    },
+    {
+      "slug": "08-rowing-un-bras-haltere",
+      "source_clip": "one-arm-dumbbell-row",
+      "muscles": [
+        "lats"
+      ],
+      "frames": 8
+    },
+    {
+      "slug": "09-tractions",
+      "source_clip": "pull-up",
+      "muscles": [
+        "lats",
+        "biceps"
+      ],
+      "frames": 8
+    },
+    {
+      "slug": "10-developpe-epaules-halteres",
+      "source_clip": "seated-dumbbell-shoulder-press",
+      "muscles": [
+        "shoulders",
+        "triceps"
+      ],
+      "frames": 8
+    },
+    {
+      "slug": "11-elevations-laterales-halteres",
+      "source_clip": "dumbbell-lateral-raise",
+      "muscles": [
+        "shoulders"
+      ],
+      "frames": 8
+    },
+    {
+      "slug": "12-curl-biceps-halteres",
+      "source_clip": "dumbbell-biceps-curl",
+      "muscles": [
+        "biceps"
+      ],
+      "frames": 8
+    }
+  ],
+  "frame_export": {
+    "naming": "01.png through 08.png",
+    "one_image_per_file": true,
+    "contact_sheets": false,
+    "gif": false
+  }
+}
