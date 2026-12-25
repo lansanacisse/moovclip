@@ -119,7 +119,7 @@ cam.data.lens=55; scene.camera=cam
 for loc,power,size in [(( -3,-4,4),850,4),((3,1,3),650,3),((0,3,2),450,2)]:
     bpy.ops.object.light_add(type='AREA',location=loc); l=bpy.context.object; l.data.energy=power; l.data.shape='DISK'; l.data.size=size
     l.rotation_euler=(Vector((0,0,1.2))-l.location).to_track_quat('-Z','Y').to_euler()
-scene.render.engine='BLENDER_EEVEE_NEXT'
+scene.render.engine='BLENDER_EEVEE'  # Blender 5.x enum
 scene.render.resolution_x=1080; scene.render.resolution_y=1920; scene.render.resolution_percentage=100
 scene.render.film_transparent=False
 scene.view_settings.view_transform='AgX'
