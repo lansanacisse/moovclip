@@ -1,0 +1,30 @@
+name: Fabriquer des reels
+on:
+  workflow_dispatch:
+    inputs:
+      numeros:
+        description: "Numéros des reels, par exemple 1-50"
+        required: true
+        default: "1-50"
+permissions:
+  contents: read
+jobs:
+  reels:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: pip install -r requirements.txt
+      - run: python reel.py "$NUMEROS"
+        env:
+          NUMEROS: ${{ inputs.numeros }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reels
+          path: sortie/
+          retention-days: 7
+          compression-level: 0

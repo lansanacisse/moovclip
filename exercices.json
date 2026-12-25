@@ -1,0 +1,2084 @@
+[
+ {
+  "id": "dumbbell-biceps-curl",
+  "nom": "Curl biceps aux haltères",
+  "materiel": "H",
+  "famille": "curl",
+  "type": "i",
+  "principal": [
+   "biceps"
+  ],
+  "secondaire": [
+   "brachioradialis"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "push-up",
+  "nom": "Pompes",
+  "materiel": "P",
+  "famille": "pompe",
+  "type": "c",
+  "principal": [
+   "chest"
+  ],
+  "secondaire": [
+   "triceps",
+   "frontdelt"
+  ],
+  "duree": 3.6
+ },
+ {
+  "id": "barbell-back-squat",
+  "nom": "Squat à la barre",
+  "materiel": "B",
+  "famille": "squat",
+  "type": "c",
+  "principal": [
+   "quads",
+   "glutes"
+  ],
+  "secondaire": [
+   "hamstrings",
+   "lowerback",
+   "adductors"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "bodyweight-squat",
+  "nom": "Squat sans poids",
+  "materiel": "P",
+  "famille": "squat",
+  "type": "c",
+  "principal": [
+   "quads",
+   "glutes"
+  ],
+  "secondaire": [
+   "hamstrings",
+   "adductors"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "standing-dumbbell-calf-raise",
+  "nom": "Mollets debout aux haltères",
+  "materiel": "H",
+  "famille": "mollet",
+  "type": "i",
+  "principal": [
+   "calves"
+  ],
+  "secondaire": [],
+  "duree": 3.2
+ },
+ {
+  "id": "dumbbell-stiff-leg-deadlift",
+  "nom": "Soulevé jambes tendues aux haltères",
+  "materiel": "H",
+  "famille": "hinge",
+  "type": "c",
+  "principal": [
+   "hamstrings",
+   "glutes"
+  ],
+  "secondaire": [
+   "lowerback"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "barbell-deadlift",
+  "nom": "Soulevé de terre",
+  "materiel": "B",
+  "famille": "hinge",
+  "type": "c",
+  "principal": [
+   "glutes",
+   "hamstrings",
+   "lowerback"
+  ],
+  "secondaire": [
+   "quads",
+   "traps",
+   "forearm",
+   "lats"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "barbell-front-squat",
+  "nom": "Squat avant",
+  "materiel": "B",
+  "famille": "squat",
+  "type": "c",
+  "principal": [
+   "quads",
+   "glutes"
+  ],
+  "secondaire": [
+   "hamstrings",
+   "lowerback"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "glute-bridge",
+  "nom": "Pont fessier",
+  "materiel": "P",
+  "famille": "pont",
+  "type": "c",
+  "principal": [
+   "glutes"
+  ],
+  "secondaire": [
+   "hamstrings"
+  ],
+  "duree": 3.6
+ },
+ {
+  "id": "barbell-hip-thrust",
+  "nom": "Hip thrust",
+  "materiel": "B",
+  "famille": "pont",
+  "type": "c",
+  "principal": [
+   "glutes"
+  ],
+  "secondaire": [
+   "hamstrings",
+   "quads"
+  ],
+  "duree": 3.8
+ },
+ {
+  "id": "lying-leg-curl",
+  "nom": "Leg curl allongé",
+  "materiel": "M",
+  "famille": "legcurl",
+  "type": "i",
+  "principal": [
+   "hamstrings"
+  ],
+  "secondaire": [
+   "calves"
+  ],
+  "duree": 3.8
+ },
+ {
+  "id": "leg-extension",
+  "nom": "Leg extension",
+  "materiel": "M",
+  "famille": "legext",
+  "type": "i",
+  "principal": [
+   "quads"
+  ],
+  "secondaire": [],
+  "duree": 3.8
+ },
+ {
+  "id": "leg-press",
+  "nom": "Presse à cuisses",
+  "materiel": "M",
+  "famille": "presse",
+  "type": "c",
+  "principal": [
+   "quads",
+   "glutes"
+  ],
+  "secondaire": [
+   "hamstrings",
+   "adductors"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "dumbbell-forward-lunge",
+  "nom": "Fentes avant",
+  "materiel": "H",
+  "famille": "fente",
+  "type": "c",
+  "principal": [
+   "quads",
+   "glutes"
+  ],
+  "secondaire": [
+   "hamstrings",
+   "calves",
+   "adductors"
+  ],
+  "duree": 4.4
+ },
+ {
+  "id": "barbell-romanian-deadlift",
+  "nom": "Soulevé de terre roumain",
+  "materiel": "B",
+  "famille": "hinge",
+  "type": "c",
+  "principal": [
+   "hamstrings",
+   "glutes"
+  ],
+  "secondaire": [
+   "lowerback",
+   "forearm"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "dumbbell-bulgarian-split-squat",
+  "nom": "Squat bulgare",
+  "materiel": "H",
+  "famille": "bulgare",
+  "type": "c",
+  "principal": [
+   "quads",
+   "glutes"
+  ],
+  "secondaire": [
+   "hamstrings",
+   "adductors"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "zercher-squat",
+  "nom": "Squat Zercher",
+  "materiel": "B",
+  "famille": "squat",
+  "type": "c",
+  "principal": [
+   "quads",
+   "glutes"
+  ],
+  "secondaire": [
+   "hamstrings",
+   "lowerback"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "barbell-bench-press",
+  "nom": "Développé couché",
+  "materiel": "B",
+  "famille": "couche",
+  "type": "c",
+  "principal": [
+   "chest"
+  ],
+  "secondaire": [
+   "triceps",
+   "frontdelt"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "dumbbell-bench-press",
+  "nom": "Développé couché aux haltères",
+  "materiel": "H",
+  "famille": "couche",
+  "type": "c",
+  "principal": [
+   "chest"
+  ],
+  "secondaire": [
+   "triceps",
+   "frontdelt"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "seated-dumbbell-shoulder-press",
+  "nom": "Développé épaules assis",
+  "materiel": "H",
+  "famille": "militaire",
+  "type": "c",
+  "principal": [
+   "frontdelt",
+   "sidedelt"
+  ],
+  "secondaire": [
+   "triceps"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "triceps-dip",
+  "nom": "Dips triceps",
+  "materiel": "T",
+  "famille": "dips",
+  "type": "c",
+  "principal": [
+   "triceps"
+  ],
+  "secondaire": [
+   "chest",
+   "frontdelt"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "dumbbell-fly",
+  "nom": "Écarté couché",
+  "materiel": "H",
+  "famille": "ecarte",
+  "type": "i",
+  "principal": [
+   "chest"
+  ],
+  "secondaire": [
+   "frontdelt"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "dumbbell-front-raise",
+  "nom": "Élévations frontales",
+  "materiel": "H",
+  "famille": "frontale",
+  "type": "i",
+  "principal": [
+   "frontdelt"
+  ],
+  "secondaire": [
+   "sidedelt"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "incline-dumbbell-press",
+  "nom": "Développé incliné aux haltères",
+  "materiel": "H",
+  "famille": "incline",
+  "type": "c",
+  "principal": [
+   "chest",
+   "frontdelt"
+  ],
+  "secondaire": [
+   "triceps"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "dumbbell-lateral-raise",
+  "nom": "Élévations latérales",
+  "materiel": "H",
+  "famille": "laterale",
+  "type": "i",
+  "principal": [
+   "sidedelt"
+  ],
+  "secondaire": [
+   "traps"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "standing-dumbbell-triceps-extension",
+  "nom": "Extension triceps nuque",
+  "materiel": "H",
+  "famille": "tri-nuque",
+  "type": "i",
+  "principal": [
+   "triceps"
+  ],
+  "secondaire": [],
+  "duree": 4
+ },
+ {
+  "id": "standing-military-press",
+  "nom": "Développé militaire",
+  "materiel": "B",
+  "famille": "militaire",
+  "type": "c",
+  "principal": [
+   "frontdelt",
+   "sidedelt"
+  ],
+  "secondaire": [
+   "triceps"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "triceps-pushdown",
+  "nom": "Extension triceps à la poulie",
+  "materiel": "C",
+  "famille": "tri-poulie",
+  "type": "i",
+  "principal": [
+   "triceps"
+  ],
+  "secondaire": [],
+  "duree": 4
+ },
+ {
+  "id": "skull-crusher",
+  "nom": "Barre au front",
+  "materiel": "B",
+  "famille": "tri-front",
+  "type": "i",
+  "principal": [
+   "triceps"
+  ],
+  "secondaire": [
+   "forearm"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "barbell-curl",
+  "nom": "Curl à la barre",
+  "materiel": "B",
+  "famille": "curl",
+  "type": "i",
+  "principal": [
+   "biceps"
+  ],
+  "secondaire": [
+   "brachioradialis"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "bent-over-barbell-row",
+  "nom": "Rowing barre",
+  "materiel": "B",
+  "famille": "rowing",
+  "type": "c",
+  "principal": [
+   "lats",
+   "traps"
+  ],
+  "secondaire": [
+   "biceps",
+   "reardelt",
+   "lowerback"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "seated-cable-row",
+  "nom": "Tirage horizontal",
+  "materiel": "C",
+  "famille": "tirage-h",
+  "type": "c",
+  "principal": [
+   "lats",
+   "traps"
+  ],
+  "secondaire": [
+   "biceps",
+   "reardelt"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "chin-up",
+  "nom": "Tractions supination",
+  "materiel": "T",
+  "famille": "traction",
+  "type": "c",
+  "principal": [
+   "lats",
+   "biceps"
+  ],
+  "secondaire": [
+   "brachioradialis",
+   "traps"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "crunch",
+  "nom": "Crunch",
+  "materiel": "P",
+  "famille": "crunch",
+  "type": "i",
+  "principal": [
+   "abs"
+  ],
+  "secondaire": [
+   "obliques"
+  ],
+  "duree": 3.4
+ },
+ {
+  "id": "one-arm-dumbbell-row",
+  "nom": "Rowing à un bras",
+  "materiel": "H",
+  "famille": "rowing",
+  "type": "c",
+  "principal": [
+   "lats",
+   "traps"
+  ],
+  "secondaire": [
+   "biceps",
+   "reardelt"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "face-pull",
+  "nom": "Face pull",
+  "materiel": "C",
+  "famille": "arriere",
+  "type": "i",
+  "principal": [
+   "reardelt",
+   "traps"
+  ],
+  "secondaire": [
+   "sidedelt"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "hammer-curl",
+  "nom": "Curl marteau",
+  "materiel": "H",
+  "famille": "marteau",
+  "type": "i",
+  "principal": [
+   "biceps",
+   "brachioradialis"
+  ],
+  "secondaire": [],
+  "duree": 4
+ },
+ {
+  "id": "hanging-leg-raise",
+  "nom": "Relevé de jambes suspendu",
+  "materiel": "T",
+  "famille": "releve",
+  "type": "i",
+  "principal": [
+   "abs"
+  ],
+  "secondaire": [
+   "hipflexors",
+   "obliques"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "lying-leg-raise",
+  "nom": "Relevé de jambes au sol",
+  "materiel": "P",
+  "famille": "releve",
+  "type": "i",
+  "principal": [
+   "abs"
+  ],
+  "secondaire": [
+   "hipflexors"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "plank",
+  "nom": "Planche",
+  "materiel": "P",
+  "famille": "planche",
+  "type": "i",
+  "principal": [
+   "abs",
+   "obliques"
+  ],
+  "secondaire": [],
+  "duree": 3
+ },
+ {
+  "id": "wide-grip-lat-pulldown",
+  "nom": "Tirage vertical prise large",
+  "materiel": "C",
+  "famille": "traction",
+  "type": "c",
+  "principal": [
+   "lats"
+  ],
+  "secondaire": [
+   "biceps",
+   "reardelt",
+   "traps"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "pull-up",
+  "nom": "Tractions",
+  "materiel": "T",
+  "famille": "traction",
+  "type": "c",
+  "principal": [
+   "lats"
+  ],
+  "secondaire": [
+   "biceps",
+   "reardelt",
+   "traps"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "incline-reverse-fly",
+  "nom": "Oiseau sur banc incliné",
+  "materiel": "H",
+  "famille": "arriere",
+  "type": "i",
+  "principal": [
+   "reardelt"
+  ],
+  "secondaire": [
+   "traps"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "dumbbell-shrug",
+  "nom": "Shrugs aux haltères",
+  "materiel": "H",
+  "famille": "shrug",
+  "type": "i",
+  "principal": [
+   "traps"
+  ],
+  "secondaire": [],
+  "duree": 3.2
+ },
+ {
+  "id": "russian-twist",
+  "nom": "Russian twist",
+  "materiel": "P",
+  "famille": "rotation",
+  "type": "i",
+  "principal": [
+   "obliques",
+   "abs"
+  ],
+  "secondaire": [
+   "hipflexors"
+  ],
+  "duree": 3.6
+ },
+ {
+  "id": "barbell-shrug",
+  "nom": "Shrugs à la barre",
+  "materiel": "B",
+  "famille": "shrug",
+  "type": "i",
+  "principal": [
+   "traps"
+  ],
+  "secondaire": [
+   "forearm"
+  ],
+  "duree": 3.2
+ },
+ {
+  "id": "close-grip-barbell-bench-press",
+  "nom": "Développé couché prise serrée",
+  "materiel": "B",
+  "famille": "serre",
+  "type": "c",
+  "principal": [
+   "triceps",
+   "chest"
+  ],
+  "secondaire": [
+   "frontdelt"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "bent-over-dumbbell-row",
+  "nom": "Rowing buste penché",
+  "materiel": "H",
+  "famille": "rowing",
+  "type": "c",
+  "principal": [
+   "lats",
+   "traps"
+  ],
+  "secondaire": [
+   "biceps",
+   "reardelt",
+   "lowerback"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "good-morning",
+  "nom": "Good morning",
+  "materiel": "B",
+  "famille": "hinge",
+  "type": "c",
+  "principal": [
+   "hamstrings",
+   "glutes"
+  ],
+  "secondaire": [
+   "lowerback"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "incline-barbell-bench-press",
+  "nom": "Développé incliné à la barre",
+  "materiel": "B",
+  "famille": "incline",
+  "type": "c",
+  "principal": [
+   "chest",
+   "frontdelt"
+  ],
+  "secondaire": [
+   "triceps"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "incline-dumbbell-row",
+  "nom": "Rowing sur banc incliné",
+  "materiel": "H",
+  "famille": "rowing",
+  "type": "c",
+  "principal": [
+   "lats",
+   "traps"
+  ],
+  "secondaire": [
+   "biceps",
+   "reardelt"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "dumbbell-triceps-kickback",
+  "nom": "Kickback triceps",
+  "materiel": "H",
+  "famille": "kickback",
+  "type": "i",
+  "principal": [
+   "triceps"
+  ],
+  "secondaire": [],
+  "duree": 4
+ },
+ {
+  "id": "dumbbell-reverse-lunge",
+  "nom": "Fentes arrière",
+  "materiel": "H",
+  "famille": "fente",
+  "type": "c",
+  "principal": [
+   "quads",
+   "glutes"
+  ],
+  "secondaire": [
+   "hamstrings",
+   "adductors"
+  ],
+  "duree": 4.4
+ },
+ {
+  "id": "rope-triceps-pushdown",
+  "nom": "Extension triceps à la corde",
+  "materiel": "C",
+  "famille": "tri-poulie",
+  "type": "i",
+  "principal": [
+   "triceps"
+  ],
+  "secondaire": [],
+  "duree": 4
+ },
+ {
+  "id": "sumo-deadlift",
+  "nom": "Soulevé de terre sumo",
+  "materiel": "B",
+  "famille": "hinge",
+  "type": "c",
+  "principal": [
+   "glutes",
+   "quads",
+   "hamstrings"
+  ],
+  "secondaire": [
+   "adductors",
+   "lowerback",
+   "traps",
+   "forearm"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "underhand-lat-pulldown",
+  "nom": "Tirage vertical supination",
+  "materiel": "C",
+  "famille": "traction",
+  "type": "c",
+  "principal": [
+   "lats",
+   "biceps"
+  ],
+  "secondaire": [
+   "brachioradialis",
+   "traps"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "close-grip-push-up",
+  "nom": "Pompes serrées",
+  "materiel": "P",
+  "famille": "pompe-serree",
+  "type": "c",
+  "principal": [
+   "triceps",
+   "chest"
+  ],
+  "secondaire": [
+   "frontdelt"
+  ],
+  "duree": 3.6
+ },
+ {
+  "id": "dumbbell-squat",
+  "nom": "Squat aux haltères",
+  "materiel": "H",
+  "famille": "squat",
+  "type": "c",
+  "principal": [
+   "quads",
+   "glutes"
+  ],
+  "secondaire": [
+   "hamstrings",
+   "adductors"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "reverse-barbell-curl",
+  "nom": "Curl inversé",
+  "materiel": "B",
+  "famille": "marteau",
+  "type": "i",
+  "principal": [
+   "brachioradialis",
+   "biceps"
+  ],
+  "secondaire": [
+   "forearm"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "straight-arm-pulldown",
+  "nom": "Pull-over à la poulie",
+  "materiel": "C",
+  "famille": "pullover",
+  "type": "i",
+  "principal": [
+   "lats"
+  ],
+  "secondaire": [
+   "triceps",
+   "reardelt"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "superman",
+  "nom": "Superman",
+  "materiel": "P",
+  "famille": "lombaire",
+  "type": "i",
+  "principal": [
+   "lowerback",
+   "glutes"
+  ],
+  "secondaire": [
+   "hamstrings",
+   "reardelt"
+  ],
+  "duree": 3.6
+ },
+ {
+  "id": "barbell-upright-row",
+  "nom": "Tirage menton à la barre",
+  "materiel": "B",
+  "famille": "menton",
+  "type": "i",
+  "principal": [
+   "sidedelt",
+   "traps"
+  ],
+  "secondaire": [
+   "frontdelt",
+   "biceps"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "bicycle-crunch",
+  "nom": "Crunch vélo",
+  "materiel": "P",
+  "famille": "velo",
+  "type": "i",
+  "principal": [
+   "abs",
+   "obliques"
+  ],
+  "secondaire": [
+   "hipflexors"
+  ],
+  "duree": 3.2
+ },
+ {
+  "id": "barbell-pullover",
+  "nom": "Pull-over à la barre",
+  "materiel": "B",
+  "famille": "pullover",
+  "type": "i",
+  "principal": [
+   "lats",
+   "chest"
+  ],
+  "secondaire": [
+   "triceps"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "bench-dip",
+  "nom": "Dips sur banc",
+  "materiel": "P",
+  "famille": "dips",
+  "type": "c",
+  "principal": [
+   "triceps"
+  ],
+  "secondaire": [
+   "chest",
+   "frontdelt"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "concentration-curl",
+  "nom": "Curl concentré",
+  "materiel": "H",
+  "famille": "concentre",
+  "type": "i",
+  "principal": [
+   "biceps"
+  ],
+  "secondaire": [
+   "brachioradialis"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "dumbbell-upright-row",
+  "nom": "Tirage menton aux haltères",
+  "materiel": "H",
+  "famille": "menton",
+  "type": "i",
+  "principal": [
+   "sidedelt",
+   "traps"
+  ],
+  "secondaire": [
+   "frontdelt",
+   "biceps"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "single-leg-dumbbell-deadlift",
+  "nom": "Soulevé sur une jambe",
+  "materiel": "H",
+  "famille": "hinge1",
+  "type": "c",
+  "principal": [
+   "hamstrings",
+   "glutes"
+  ],
+  "secondaire": [
+   "lowerback",
+   "adductors"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "standing-dumbbell-shoulder-press",
+  "nom": "Développé épaules debout",
+  "materiel": "H",
+  "famille": "militaire",
+  "type": "c",
+  "principal": [
+   "frontdelt",
+   "sidedelt"
+  ],
+  "secondaire": [
+   "triceps",
+   "traps"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "arnold-dumbbell-press",
+  "nom": "Développé Arnold",
+  "materiel": "H",
+  "famille": "arnold",
+  "type": "c",
+  "principal": [
+   "frontdelt",
+   "sidedelt"
+  ],
+  "secondaire": [
+   "triceps"
+  ],
+  "duree": 4.8
+ },
+ {
+  "id": "glute-kickback",
+  "nom": "Kickback fessier",
+  "materiel": "P",
+  "famille": "abduction",
+  "type": "i",
+  "principal": [
+   "glutes"
+  ],
+  "secondaire": [
+   "hamstrings"
+  ],
+  "duree": 3.2
+ },
+ {
+  "id": "goblet-squat",
+  "nom": "Goblet squat",
+  "materiel": "H",
+  "famille": "squat",
+  "type": "c",
+  "principal": [
+   "quads",
+   "glutes"
+  ],
+  "secondaire": [
+   "hamstrings",
+   "adductors",
+   "abs"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "cable-rope-overhead-triceps-extension",
+  "nom": "Extension nuque à la poulie",
+  "materiel": "C",
+  "famille": "tri-nuque",
+  "type": "i",
+  "principal": [
+   "triceps"
+  ],
+  "secondaire": [],
+  "duree": 4
+ },
+ {
+  "id": "dumbbell-step-up",
+  "nom": "Montées sur banc",
+  "materiel": "H",
+  "famille": "stepup",
+  "type": "c",
+  "principal": [
+   "quads",
+   "glutes"
+  ],
+  "secondaire": [
+   "hamstrings",
+   "calves"
+  ],
+  "duree": 5.6
+ },
+ {
+  "id": "cable-lateral-raise",
+  "nom": "Élévation latérale à la poulie",
+  "materiel": "C",
+  "famille": "laterale",
+  "type": "i",
+  "principal": [
+   "sidedelt"
+  ],
+  "secondaire": [
+   "traps",
+   "frontdelt"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "dumbbell-pullover",
+  "nom": "Pull-over à l'haltère",
+  "materiel": "H",
+  "famille": "pullover",
+  "type": "i",
+  "principal": [
+   "lats",
+   "chest"
+  ],
+  "secondaire": [
+   "triceps",
+   "frontdelt"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "mountain-climber",
+  "nom": "Mountain climbers",
+  "materiel": "P",
+  "famille": "climber",
+  "type": "i",
+  "principal": [
+   "quads",
+   "abs"
+  ],
+  "secondaire": [
+   "hipflexors",
+   "frontdelt",
+   "chest"
+  ],
+  "duree": 2.4
+ },
+ {
+  "id": "side-plank",
+  "nom": "Planche latérale",
+  "materiel": "P",
+  "famille": "planche-l",
+  "type": "i",
+  "principal": [
+   "obliques",
+   "abs"
+  ],
+  "secondaire": [
+   "sidedelt",
+   "glutes"
+  ],
+  "duree": 3
+ },
+ {
+  "id": "alternating-dumbbell-front-raise",
+  "nom": "Élévations frontales alternées",
+  "materiel": "H",
+  "famille": "frontale",
+  "type": "i",
+  "principal": [
+   "frontdelt"
+  ],
+  "secondaire": [
+   "sidedelt"
+  ],
+  "duree": 6.4
+ },
+ {
+  "id": "barbell-glute-bridge",
+  "nom": "Pont fessier à la barre",
+  "materiel": "B",
+  "famille": "pont",
+  "type": "c",
+  "principal": [
+   "glutes"
+  ],
+  "secondaire": [
+   "hamstrings"
+  ],
+  "duree": 3.6
+ },
+ {
+  "id": "kneeling-cable-crunch",
+  "nom": "Crunch à la poulie",
+  "materiel": "C",
+  "famille": "crunch",
+  "type": "i",
+  "principal": [
+   "abs"
+  ],
+  "secondaire": [
+   "obliques"
+  ],
+  "duree": 3.85
+ },
+ {
+  "id": "cable-curl",
+  "nom": "Curl à la poulie",
+  "materiel": "C",
+  "famille": "curl",
+  "type": "i",
+  "principal": [
+   "biceps"
+  ],
+  "secondaire": [
+   "brachioradialis"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "cable-rope-hammer-curl",
+  "nom": "Curl marteau à la corde",
+  "materiel": "C",
+  "famille": "marteau",
+  "type": "i",
+  "principal": [
+   "biceps",
+   "brachioradialis"
+  ],
+  "secondaire": [],
+  "duree": 4
+ },
+ {
+  "id": "chest-dip",
+  "nom": "Dips pectoraux",
+  "materiel": "T",
+  "famille": "dips",
+  "type": "c",
+  "principal": [
+   "chest"
+  ],
+  "secondaire": [
+   "triceps",
+   "frontdelt"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "close-grip-lat-pulldown",
+  "nom": "Tirage vertical prise serrée",
+  "materiel": "C",
+  "famille": "traction",
+  "type": "c",
+  "principal": [
+   "lats"
+  ],
+  "secondaire": [
+   "biceps",
+   "reardelt",
+   "traps"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "dead-bug",
+  "nom": "Dead bug",
+  "materiel": "P",
+  "famille": "deadbug",
+  "type": "i",
+  "principal": [
+   "abs"
+  ],
+  "secondaire": [
+   "hipflexors",
+   "obliques"
+  ],
+  "duree": 6.4
+ },
+ {
+  "id": "ez-bar-curl",
+  "nom": "Curl à la barre EZ",
+  "materiel": "B",
+  "famille": "curl",
+  "type": "i",
+  "principal": [
+   "biceps"
+  ],
+  "secondaire": [
+   "brachioradialis"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "ez-bar-skull-crusher",
+  "nom": "Barre au front EZ",
+  "materiel": "B",
+  "famille": "tri-front",
+  "type": "i",
+  "principal": [
+   "triceps"
+  ],
+  "secondaire": [
+   "forearm"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "incline-hammer-grip-dumbbell-press",
+  "nom": "Développé incliné prise neutre",
+  "materiel": "H",
+  "famille": "incline",
+  "type": "c",
+  "principal": [
+   "chest",
+   "frontdelt"
+  ],
+  "secondaire": [
+   "triceps"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "incline-dumbbell-curl",
+  "nom": "Curl incliné",
+  "materiel": "H",
+  "famille": "curl-incline",
+  "type": "i",
+  "principal": [
+   "biceps"
+  ],
+  "secondaire": [
+   "brachioradialis"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "incline-push-up",
+  "nom": "Pompes inclinées",
+  "materiel": "P",
+  "famille": "pompe-inclinee",
+  "type": "c",
+  "principal": [
+   "chest"
+  ],
+  "secondaire": [
+   "triceps",
+   "frontdelt"
+  ],
+  "duree": 3.6
+ },
+ {
+  "id": "pallof-press",
+  "nom": "Pallof press",
+  "materiel": "C",
+  "famille": "pallof",
+  "type": "i",
+  "principal": [
+   "obliques",
+   "abs"
+  ],
+  "secondaire": [
+   "chest",
+   "frontdelt",
+   "triceps"
+  ],
+  "duree": 3.8
+ },
+ {
+  "id": "reverse-crunch",
+  "nom": "Crunch inversé",
+  "materiel": "P",
+  "famille": "crunch-inv",
+  "type": "i",
+  "principal": [
+   "abs"
+  ],
+  "secondaire": [
+   "hipflexors",
+   "obliques"
+  ],
+  "duree": 3.5
+ },
+ {
+  "id": "seated-barbell-shoulder-press",
+  "nom": "Développé militaire assis",
+  "materiel": "B",
+  "famille": "militaire",
+  "type": "c",
+  "principal": [
+   "frontdelt",
+   "sidedelt"
+  ],
+  "secondaire": [
+   "triceps"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "seated-rear-delt-raise",
+  "nom": "Oiseau assis",
+  "materiel": "H",
+  "famille": "arriere",
+  "type": "i",
+  "principal": [
+   "reardelt"
+  ],
+  "secondaire": [
+   "traps"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "single-leg-glute-bridge",
+  "nom": "Pont fessier sur une jambe",
+  "materiel": "P",
+  "famille": "pont1",
+  "type": "c",
+  "principal": [
+   "glutes"
+  ],
+  "secondaire": [
+   "hamstrings"
+  ],
+  "duree": 3.6
+ },
+ {
+  "id": "v-bar-lat-pulldown",
+  "nom": "Tirage vertical prise V",
+  "materiel": "C",
+  "famille": "traction",
+  "type": "c",
+  "principal": [
+   "lats"
+  ],
+  "secondaire": [
+   "biceps",
+   "reardelt",
+   "traps"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "ab-wheel-rollout",
+  "nom": "Roulette abdominale",
+  "materiel": "R",
+  "famille": "roulette",
+  "type": "i",
+  "principal": [
+   "abs"
+  ],
+  "secondaire": [
+   "obliques",
+   "lats",
+   "frontdelt"
+  ],
+  "duree": 4.2
+ },
+ {
+  "id": "band-assisted-pull-up",
+  "nom": "Tractions avec élastique",
+  "materiel": "T",
+  "famille": "traction",
+  "type": "c",
+  "principal": [
+   "lats"
+  ],
+  "secondaire": [
+   "biceps",
+   "reardelt",
+   "traps"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "barbell-walking-lunge",
+  "nom": "Fentes marchées à la barre",
+  "materiel": "B",
+  "famille": "fente",
+  "type": "c",
+  "principal": [
+   "quads",
+   "glutes"
+  ],
+  "secondaire": [
+   "hamstrings",
+   "calves",
+   "adductors"
+  ],
+  "duree": 5.8
+ },
+ {
+  "id": "barbell-box-squat",
+  "nom": "Box squat",
+  "materiel": "B",
+  "famille": "squat",
+  "type": "c",
+  "principal": [
+   "quads",
+   "glutes"
+  ],
+  "secondaire": [
+   "hamstrings",
+   "lowerback",
+   "adductors"
+  ],
+  "duree": 4.3
+ },
+ {
+  "id": "bodyweight-walking-lunge",
+  "nom": "Fentes marchées",
+  "materiel": "P",
+  "famille": "fente",
+  "type": "c",
+  "principal": [
+   "quads",
+   "glutes"
+  ],
+  "secondaire": [
+   "hamstrings",
+   "calves",
+   "adductors"
+  ],
+  "duree": 5.8
+ },
+ {
+  "id": "cable-deadlift",
+  "nom": "Soulevé de terre à la poulie",
+  "materiel": "C",
+  "famille": "hinge",
+  "type": "c",
+  "principal": [
+   "quads",
+   "glutes",
+   "hamstrings"
+  ],
+  "secondaire": [
+   "lowerback",
+   "forearm"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "seated-cable-shoulder-press",
+  "nom": "Développé épaules à la poulie",
+  "materiel": "C",
+  "famille": "militaire",
+  "type": "c",
+  "principal": [
+   "frontdelt",
+   "sidedelt"
+  ],
+  "secondaire": [
+   "triceps"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "seated-cable-chest-press",
+  "nom": "Développé assis à la poulie",
+  "materiel": "C",
+  "famille": "couche",
+  "type": "c",
+  "principal": [
+   "chest"
+  ],
+  "secondaire": [
+   "triceps",
+   "frontdelt"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "cable-rear-delt-fly",
+  "nom": "Oiseau à la poulie",
+  "materiel": "C",
+  "famille": "arriere",
+  "type": "i",
+  "principal": [
+   "reardelt"
+  ],
+  "secondaire": [
+   "traps"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "chest-supported-t-bar-row",
+  "nom": "Rowing T-bar buste appuyé",
+  "materiel": "M",
+  "famille": "rowing",
+  "type": "c",
+  "principal": [
+   "lats",
+   "traps"
+  ],
+  "secondaire": [
+   "biceps",
+   "reardelt"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "inverted-row",
+  "nom": "Rowing inversé",
+  "materiel": "T",
+  "famille": "rowing-inv",
+  "type": "c",
+  "principal": [
+   "lats",
+   "traps"
+  ],
+  "secondaire": [
+   "biceps",
+   "reardelt"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "two-arm-kettlebell-press",
+  "nom": "Développé aux kettlebells",
+  "materiel": "K",
+  "famille": "militaire",
+  "type": "c",
+  "principal": [
+   "frontdelt",
+   "sidedelt"
+  ],
+  "secondaire": [
+   "triceps"
+  ],
+  "duree": 4.2
+ },
+ {
+  "id": "one-arm-kettlebell-swing",
+  "nom": "Swing à un bras",
+  "materiel": "K",
+  "famille": "swing",
+  "type": "c",
+  "principal": [
+   "glutes",
+   "hamstrings"
+  ],
+  "secondaire": [
+   "lowerback",
+   "frontdelt"
+  ],
+  "duree": 2.6
+ },
+ {
+  "id": "smith-machine-bench-press",
+  "nom": "Développé couché Smith",
+  "materiel": "M",
+  "famille": "couche",
+  "type": "c",
+  "principal": [
+   "chest"
+  ],
+  "secondaire": [
+   "triceps",
+   "frontdelt"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "smith-machine-incline-bench-press",
+  "nom": "Développé incliné Smith",
+  "materiel": "M",
+  "famille": "incline",
+  "type": "c",
+  "principal": [
+   "chest",
+   "frontdelt"
+  ],
+  "secondaire": [
+   "triceps"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "smith-machine-shoulder-press",
+  "nom": "Développé épaules Smith",
+  "materiel": "M",
+  "famille": "militaire",
+  "type": "c",
+  "principal": [
+   "frontdelt",
+   "sidedelt"
+  ],
+  "secondaire": [
+   "triceps"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "smith-machine-bent-over-row",
+  "nom": "Rowing Smith",
+  "materiel": "M",
+  "famille": "rowing",
+  "type": "c",
+  "principal": [
+   "lats",
+   "traps"
+  ],
+  "secondaire": [
+   "biceps",
+   "reardelt",
+   "lowerback"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "smith-machine-bulgarian-split-squat",
+  "nom": "Squat bulgare Smith",
+  "materiel": "M",
+  "famille": "bulgare",
+  "type": "c",
+  "principal": [
+   "quads",
+   "glutes"
+  ],
+  "secondaire": [
+   "hamstrings",
+   "adductors"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "smith-machine-squat",
+  "nom": "Squat Smith",
+  "materiel": "M",
+  "famille": "squat",
+  "type": "c",
+  "principal": [
+   "quads",
+   "glutes"
+  ],
+  "secondaire": [
+   "hamstrings",
+   "lowerback"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "split-squat-jump",
+  "nom": "Fentes sautées",
+  "materiel": "P",
+  "famille": "saut",
+  "type": "c",
+  "principal": [
+   "quads",
+   "glutes"
+  ],
+  "secondaire": [
+   "hamstrings",
+   "calves"
+  ],
+  "duree": 3.6
+ },
+ {
+  "id": "t-bar-row",
+  "nom": "Rowing T-bar",
+  "materiel": "B",
+  "famille": "rowing",
+  "type": "c",
+  "principal": [
+   "lats",
+   "traps"
+  ],
+  "secondaire": [
+   "biceps",
+   "reardelt",
+   "lowerback"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "trap-bar-deadlift",
+  "nom": "Soulevé de terre trap bar",
+  "materiel": "B",
+  "famille": "hinge",
+  "type": "c",
+  "principal": [
+   "quads",
+   "glutes",
+   "hamstrings"
+  ],
+  "secondaire": [
+   "lowerback",
+   "traps",
+   "forearm"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "standing-cable-wood-chop",
+  "nom": "Rotation à la poulie",
+  "materiel": "C",
+  "famille": "rotation",
+  "type": "i",
+  "principal": [
+   "obliques",
+   "abs"
+  ],
+  "secondaire": [
+   "frontdelt"
+  ],
+  "duree": 3.7
+ },
+ {
+  "id": "ab-crunch-machine",
+  "nom": "Crunch à la machine",
+  "materiel": "M",
+  "famille": "crunch",
+  "type": "i",
+  "principal": [
+   "abs"
+  ],
+  "secondaire": [
+   "obliques",
+   "hipflexors"
+  ],
+  "duree": 3.65
+ },
+ {
+  "id": "hip-abduction-machine",
+  "nom": "Abducteurs à la machine",
+  "materiel": "M",
+  "famille": "abduction",
+  "type": "i",
+  "principal": [
+   "glutes"
+  ],
+  "secondaire": [],
+  "duree": 3.8
+ },
+ {
+  "id": "hip-adduction-machine",
+  "nom": "Adducteurs à la machine",
+  "materiel": "M",
+  "famille": "adduction",
+  "type": "i",
+  "principal": [
+   "adductors"
+  ],
+  "secondaire": [],
+  "duree": 3.8
+ },
+ {
+  "id": "leg-press-calf-raise",
+  "nom": "Mollets à la presse",
+  "materiel": "M",
+  "famille": "mollet",
+  "type": "i",
+  "principal": [
+   "calves"
+  ],
+  "secondaire": [],
+  "duree": 3.3
+ },
+ {
+  "id": "hack-squat",
+  "nom": "Hack squat",
+  "materiel": "M",
+  "famille": "squat",
+  "type": "c",
+  "principal": [
+   "quads",
+   "glutes"
+  ],
+  "secondaire": [
+   "hamstrings",
+   "adductors"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "lever-high-row",
+  "nom": "Tirage haut à la machine",
+  "materiel": "M",
+  "famille": "tirage-haut",
+  "type": "c",
+  "principal": [
+   "lats",
+   "traps"
+  ],
+  "secondaire": [
+   "biceps",
+   "reardelt"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "back-extension",
+  "nom": "Extension lombaire",
+  "materiel": "M",
+  "famille": "lombaire",
+  "type": "i",
+  "principal": [
+   "lowerback",
+   "glutes"
+  ],
+  "secondaire": [
+   "hamstrings"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "lever-seated-row",
+  "nom": "Rowing assis à la machine",
+  "materiel": "M",
+  "famille": "tirage-h",
+  "type": "c",
+  "principal": [
+   "lats",
+   "traps"
+  ],
+  "secondaire": [
+   "biceps",
+   "reardelt"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "lever-incline-chest-press",
+  "nom": "Développé incliné à la machine",
+  "materiel": "M",
+  "famille": "incline",
+  "type": "c",
+  "principal": [
+   "chest",
+   "frontdelt"
+  ],
+  "secondaire": [
+   "triceps"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "lever-shoulder-press",
+  "nom": "Développé épaules à la machine",
+  "materiel": "M",
+  "famille": "militaire",
+  "type": "c",
+  "principal": [
+   "frontdelt",
+   "sidedelt"
+  ],
+  "secondaire": [
+   "triceps"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "lever-chest-press",
+  "nom": "Développé convergent",
+  "materiel": "M",
+  "famille": "couche",
+  "type": "c",
+  "principal": [
+   "chest"
+  ],
+  "secondaire": [
+   "triceps",
+   "frontdelt"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "machine-preacher-curl",
+  "nom": "Curl pupitre à la machine",
+  "materiel": "M",
+  "famille": "pupitre",
+  "type": "i",
+  "principal": [
+   "biceps"
+  ],
+  "secondaire": [
+   "brachioradialis"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "machine-chest-press",
+  "nom": "Développé assis à la machine",
+  "materiel": "M",
+  "famille": "couche",
+  "type": "c",
+  "principal": [
+   "chest"
+  ],
+  "secondaire": [
+   "triceps",
+   "frontdelt"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "machine-triceps-extension",
+  "nom": "Extension triceps à la machine",
+  "materiel": "M",
+  "famille": "tri-machine",
+  "type": "i",
+  "principal": [
+   "triceps"
+  ],
+  "secondaire": [],
+  "duree": 4
+ },
+ {
+  "id": "preacher-curl",
+  "nom": "Curl au pupitre",
+  "materiel": "B",
+  "famille": "pupitre",
+  "type": "i",
+  "principal": [
+   "biceps"
+  ],
+  "secondaire": [
+   "brachioradialis"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "reverse-machine-fly",
+  "nom": "Oiseau à la machine",
+  "materiel": "M",
+  "famille": "arriere",
+  "type": "i",
+  "principal": [
+   "reardelt"
+  ],
+  "secondaire": [
+   "traps"
+  ],
+  "duree": 4
+ },
+ {
+  "id": "seated-calf-raise",
+  "nom": "Mollets assis",
+  "materiel": "M",
+  "famille": "mollet-assis",
+  "type": "i",
+  "principal": [
+   "calves"
+  ],
+  "secondaire": [],
+  "duree": 3.2
+ },
+ {
+  "id": "seated-leg-curl",
+  "nom": "Leg curl assis",
+  "materiel": "M",
+  "famille": "legcurl",
+  "type": "i",
+  "principal": [
+   "hamstrings"
+  ],
+  "secondaire": [
+   "calves"
+  ],
+  "duree": 3.8
+ },
+ {
+  "id": "standing-calf-raise-machine",
+  "nom": "Mollets debout à la machine",
+  "materiel": "M",
+  "famille": "mollet",
+  "type": "i",
+  "principal": [
+   "calves"
+  ],
+  "secondaire": [],
+  "duree": 3.2
+ }
+]
