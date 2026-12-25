@@ -1,25 +1,40 @@
-name: Build mannequin GLB
+name: Build mannequin GLB and demo frames
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - "tools/blender/**"
+      - ".github/workflows/build-mannequin.yml"
 permissions:
-  contents: read
+  contents: write
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - name: Install Blender
         run: |
           sudo apt-get update
           sudo apt-get install -y blender
-      - name: Generate the GLB
+      - name: Generate GLB and 8 demo PNG frames
         run: |
-          mkdir -p assets/mannequin
+          mkdir -p assets/mannequin clips/mannequin-demo
           blender --background --python tools/blender/build_mannequin.py
-      - name: Upload GLB
+      - name: Commit demo frames into clips/
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add clips/mannequin-demo/*.png
+          if ! git diff --cached --quiet; then
+            git commit -m "Add first mannequin squat demo frames"
+            git push
+          fi
+      - name: Upload generated assets
         uses: actions/upload-artifact@v4
         with:
-          name: moovclip-mannequin-glb
-          path: assets/mannequin/moovclip-athlete.glb
+          name: moovclip-mannequin-generation
+          path: |
+            assets/mannequin/moovclip-athlete.glb
+            clips/mannequin-demo/*.png
           retention-days: 14
