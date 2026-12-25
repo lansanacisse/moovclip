@@ -86,12 +86,19 @@ for name,h,t,parent in bones:
     if parent:b.parent=arm_data.edit_bones[parent]
 bpy.ops.object.mode_set(mode='OBJECT'); arm.select_set(False)
 
-# Bind each mesh volume to a corresponding bone based on its location.
+# Bind separate anatomical volumes rigidly to named bones while preserving their world transforms.
+def bone_for(obj):
+    n=obj.name.lower()
+    if any(k in n for k in ("thigh","quadriceps","knee","glute","shorts")): return "thigh.L" if obj.location.x >= 0 else "thigh.R"
+    if "shin" in n or "sock" in n or "trainer" in n: return "shin.L" if obj.location.x >= 0 else "shin.R"
+    if any(k in n for k in ("upper arm","deltoid","biceps","forearm","hand")): return ("upper_arm.L" if obj.location.x >= 0 else "upper_arm.R") if any(k in n for k in ("upper arm","deltoid","biceps")) else ("forearm.L" if obj.location.x >= 0 else "forearm.R")
+    if any(k in n for k in ("head","hair","beard","eye","ear")): return "head"
+    return "spine"
 for o in parts:
-    o.parent=arm
-    o.matrix_parent_inverse=arm.matrix_world.inverted()
-    # rigid parenting keeps the model robust and easy to inspect
-    if "Thigh" in o.name or "Quadriceps" in o.name or "Knee" in o.name: o.parent=arm
+    world_matrix=o.matrix_world.copy()
+    o.parent=arm; o.parent_type='BONE'; o.parent_bone=bone_for(o)
+    o.matrix_world=world_matrix
+
 # Add a squat cycle on leg bones as the first animation proof.
 scene=bpy.context.scene; scene.frame_start=1; scene.frame_end=32
 for bone_name in ("thigh.L","thigh.R","shin.L","shin.R"):
