@@ -126,4 +126,15 @@ scene.view_settings.view_transform='AgX'
 # Export character, rig, camera, lights and ground to GLB.
 bpy.ops.object.select_all(action='SELECT')
 bpy.ops.export_scene.gltf(filepath=OUT, export_format='GLB', export_animations=True, export_skins=True)
+# Render an eight-frame visual proof into clips/ so the repository contains a usable example.
+DEMO_DIR = os.environ.get("MOOVCLIP_DEMO_OUT", "clips/mannequin-demo")
+os.makedirs(DEMO_DIR, exist_ok=True)
+scene.render.image_settings.file_format='PNG'
+scene.render.image_settings.color_mode='RGBA'
+scene.render.resolution_x=1080; scene.render.resolution_y=1920; scene.render.resolution_percentage=100
+for index, frame in enumerate((1,5,9,13,17,21,25,29), start=1):
+    scene.frame_set(frame)
+    scene.render.filepath=os.path.join(DEMO_DIR, f"{index:02d}.png")
+    bpy.ops.render.render(write_still=True)
 print("GLB_CREATED",OUT)
+print("DEMO_FRAMES_CREATED",DEMO_DIR)
